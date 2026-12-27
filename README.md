@@ -16,9 +16,9 @@ Quietly. Like furniture rearranged in the night.
 
 ---
 
-If you're a recruiter: yes, probably.
-If you're a developer: hello, fellow prisoner of semicolons.
-If you're my mother: I am eating properly, the laptop is not *that* hot.
+- If you're a recruiter: yes, probably.
+- If you're a developer: hello, fellow prisoner of semicolons.
+- If you're my mother: I am eating properly, the laptop is not *that* hot.
 
 ---
 
@@ -41,11 +41,3 @@ If you're my mother: I am eating properly, the laptop is not *that* hot.
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Abhi-Ray&limit=5&theme=gruvbox&combine_all_yearly_contributions=true)
-
----
-[![](https://visitcount.itsvg.in/api?id=Abhi-Ray&icon=8&color=8)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->

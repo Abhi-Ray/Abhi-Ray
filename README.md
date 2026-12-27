@@ -1,5 +1,29 @@
-# 💫 About Me:
-👋 Hello there! I'm Abhishek Ray, a passionate web developer and a 4th year computer science student. Welcome to my GitHub profile! I'm thrilled to connect with fellow developers, collaborate on web design projects, and explore the exciting world of backend development.<br><br>What I Bring to the Table<br>✨ As a web developer, I enjoy crafting beautiful and functional user interfaces that leave a lasting impression. I have a strong foundation in HTML, CSS, and JavaScript, which allows me to bring designs to life and create engaging web experiences. I'm always eager to learn and expand my skillset, so I can adapt to the ever-evolving landscape of web development.<br><br>Collaboration Opportunities<br>🤝 I'm actively seeking collaboration opportunities to work on web design projects. If you're looking for someone to join your team or contribute to an exciting web development venture, feel free to reach out. I'm particularly interested in collaborating on backend development tasks and expanding my knowledge in that area.<br><br>Let's Connect!<br>💬 I love engaging with the developer community, so please don't hesitate to ask me anything. Whether you have questions about web development, need advice, or want to discuss the latest industry trends, I'm here to help. Let's learn and grow together!<br><br>Fun Fact<br>⭐️ Here's a fun fact about me: Beyond the realm of coding, one of my favorite pastimes is traveling around the world. Exploring new cultures, experiencing diverse cuisines, and immersing myself in different environments fuels my creativity and broadens my perspective. If you have any travel recommendations or stories to share, I'd love to hear them!<br>Thanks for visiting my GitHub profile, and I look forward to connecting with you soon!
+# Abhishek Ray
+
+Somewhere on this page there is a button that says "followers."
+I don't know what they're following. I'm not sure where I'm going either.
+But we seem to be getting there quickly.
+
+---
+
+I write software. Sometimes it works the first time, and those moments
+scare me more than the errors ever did.
+
+I don't post my plans here. Plans have a way of becoming obligations,
+and obligations have a way of becoming apologies.
+Instead, things just appear here when they're done.
+Quietly. Like furniture rearranged in the night.
+
+---
+
+If you're a recruiter: yes, probably.
+If you're a developer: hello, fellow prisoner of semicolons.
+If you're my mother: I am eating properly, the laptop is not *that* hot.
+
+---
+
+*The best commit messages I've ever written were never committed.*
+*Think about that. I certainly do.*
 
 
 ## 🌐 Socials:
@@ -20,9 +44,6 @@
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=Abhi-Ray&limit=5&theme=gruvbox&combine_all_yearly_contributions=true)
-
-### 😂 Random Dev Meme
-<img src="https://rm.up.railway.app/" width="512px"/>
 
 ---
 [![](https://visitcount.itsvg.in/api?id=Abhi-Ray&icon=8&color=8)](https://visitcount.itsvg.in)
